@@ -24,7 +24,19 @@
 - 📊 Exploring Data Science and Data Analytics.
 - 🤖 Interested in AI and Agentic AI applications.
 - 🚀 Building real-world software projects.
-- 🏆 1st Place Winner – National Level HackIndia Spark-11.
+
+## 🏆 Hackathon Achievements
+
+🥇 **1st Place Winner – HackIndia Spark-11**
+National-Level Hackathon.
+
+🏆 **Winner – CBIT Hackathon**
+Participated and won as part of a team.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Hackathon_Wins-2-gold?style=for-the-badge&logo=github"/>
+</p>
+
 
 ---
 
